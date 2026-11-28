@@ -4,7 +4,7 @@ A request to build Today from this URL authorizes you to carry out setup, implem
 
 ## First contact
 
-Fetch the kit yourself. Inspect the working directory for an existing personal build and resume it when present. Otherwise create a separate local project. Preserve the owner's changes and data. Keep all real configuration, records, credentials, diagnostics and backups outside the public starter. Choose the stack yourself using the constraints in §2. Ask only for personal choices and provider authorization when needed. Begin with synthetic data immediately.
+Fetch the kit yourself. Inspect the working directory for an existing personal build and resume it when present. Otherwise create a separate local project. Preserve the owner's changes and data. Keep all real configuration, records, credentials, diagnostics and backups outside the public starter. Choose the stack yourself using the constraints in §2. Ask only for personal choices and provider authorization when needed. Begin with synthetic data immediately. Follow [provider setup](connectors/README.md) to discover, authorize and test each owner's email and calendar independently. Offer custom tools and implement an appropriate adapter when a native connector is unavailable.
 
 ## Build through the full specification
 

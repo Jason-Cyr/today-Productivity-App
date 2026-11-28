@@ -39,7 +39,7 @@ Local application server ────── Local SQLite database (canonical)
        │ authenticated loopback API       ├─ real workspace
        │                                  └─ isolated synthetic demo workspace
 Local Codex agent runtime / scheduler
-       ├─ authorized Outlook calendar and email connectors
+       ├─ independently authorized calendar and email readers (Outlook in the original)
        ├─ authorized Webex spaces, recordings, transcripts/recaps connectors
        ├─ optional browser/computer-use workflow for content available to the user
        └─ optional OneDrive/second-brain export (derived output only)
@@ -256,12 +256,14 @@ The implementing agent should use these capability classes where available; exac
 1. **Repository/software engineering:** inspect instructions, make incremental changes, maintain migrations, run the app, and validate workflows.
 2. **Frontend/product design:** implement an accessible, responsive, polished interface with consistent spacing, typography, color, interactions, and empty/loading/error states. Aim for a calm, information-dense productivity UI with Linear-like clarity without copying its branding.
 3. **Secure coding:** protect local agent endpoints, validate schemas/size limits, parameterize SQL, escape rendered source text, protect browser mutations, keep secrets out of code/logs, and test workspace isolation.
-4. **Outlook calendar connector:** enumerate the configured calendar range, retrieve event details and stable links, and expose pagination/access limits.
-5. **Outlook email connector:** search selected folders incrementally, retrieve permitted message metadata/content, and link to source messages.
+4. **Calendar connector of the owner's choice:** enumerate the configured calendar range, retrieve event details and stable links, and expose pagination/access limits.
+5. **Email connector of the owner's choice:** search selected folders incrementally, retrieve permitted message metadata/content, and link to source messages.
 6. **Webex connector:** enumerate accessible spaces and messages, meeting/recording metadata, and transcript/recap availability within user authorization.
 7. **Browser/computer use:** optional fallback for a permitted source workflow when the supported connector cannot access content the user can access. Never bypass login, MFA, authorization, or service controls.
 8. **OneDrive/SharePoint connector:** optional write access to a user-selected destination for curated summaries only.
 9. **Quality review:** verify functional behavior, source coverage semantics, responsive layout, demo isolation, privacy, and the acceptance criteria below.
+
+Email and calendar are two separate source roles. Support mixed providers, a single connected role, and custom tools. Offer readers discovered on the actual host. The original reference uses Outlook for both. A new build can use Google, Microsoft, Apple or another service with authorized read access. Store the account, provider and scope per role and show them in Integrations. Test each source on its own. Changing either role invalidates its previous coverage and outstanding scan results while preserving user-owned records. A provider with no accessible reader remains waiting. Use the [portable adapter contract](connectors/README.md) when an authorized native connector is unavailable.
 
 The repository may not contain proprietary Codex skill packages or provider-specific connectors. Do not pretend otherwise. Build adapter interfaces and document the precise user-side authorization/configuration still required. An agent role is a reusable job prompt; it is not proof that an automation is scheduled or running.
 
@@ -329,7 +331,7 @@ Keep these as local configuration or an onboarding form; do not bake the origina
 
 - Display name and timezone
 - Local database path and local app port
-- Active source connectors and authorized scope
+- Independent email and calendar provider, verified account identity, authorized scope and read adapter
 - Agent schedules and the primary laptop’s online/sleep expectations
 - Weekly closeout day, week start day, and report label/sections
 - Optional OneDrive/second-brain destination
