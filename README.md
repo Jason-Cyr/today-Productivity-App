@@ -18,3 +18,7 @@ Run `python3 demo.py` from the repository root with Python 3.8 or newer. It prin
 - **Week in review** compares meeting time to priorities and drafts a status update from completed work and your notes.
 
 Start with the [build instructions](AGENTS.md), [tool access guide](TOOLS.md) and [agent roles](agents/README.md).
+
+## Reuse
+
+The code, agent definitions, documentation and fictional example are available under the [MIT License](LICENSE). Fork or download this kit to build your own Today. Keep personal inputs, connector credentials and live outputs in a private workspace.
