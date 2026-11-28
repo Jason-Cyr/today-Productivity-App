@@ -1,24 +1,25 @@
 # Build your own Today
 
-When you have half an hour between meetings, what deserves your attention? Today brings your priorities, meeting prep and promises into one place. This is a build kit for making your own version with a coding agent. You choose the sources, the priorities and the interface.
+I asked AI to help me keep up. It gave me a daily brief. Now I had one more thing to read.
 
-## Give this to your coding agent
+So I built Today. When I get half an hour between meetings, I can open it and see which priority needs attention, what I promised someone, and what can wait. This is the kit from my video *I built the PERFECT productivity tool with Codex*. Give it to your coding agent to build a version around your day.
 
-> Read README.md, AGENTS.md, TOOLS.md and the definitions in agents/. Run the offline example. Then help me build a private Today dashboard. Ask for my timezone, up to five active priorities, and which email and calendar providers I use. Show me my Home view using the example before requesting access to any account. Start with one read-only connector and show me what evidence supports each suggested action.
+## Start with one sentence
 
-## Try a day in Today
+Open Codex, Claude Code, Cursor, or another coding agent that can fetch a public repository, write local files and run commands. Paste this:
 
-Run `python3 demo.py` from the repository root with Python 3.8 or newer. It prints a fictional morning dashboard, including the original email behind each follow-up. No packages, API keys or network connection are required. Change a due date or a meeting's priority in `examples/day.json` and run it again. The example demonstrates the output format with structured inputs; your coding agent implements the extraction and live connectors.
+> Build my own private Today app from https://github.com/Jason-Cyr/today-Productivity-App. Set it up, run it, and open it for me.
 
-## What to build
+Your agent handles the download, setup, coding and testing. You can start without a GitHub account or a connected inbox.
 
-- **Home** shows the next action, why it matters, upcoming meeting prep and what you are waiting for.
-- **Priorities** holds up to five active outcomes. You choose their order and can leave work unassigned.
-- **Commitments** keeps “I owe” separate from “waiting on,” with an owner, evidence and an optional due date.
-- **Week in review** compares meeting time to priorities and drafts a status update from completed work and your notes.
+## What happens next?
 
-Start with the [build instructions](AGENTS.md), [tool access guide](TOOLS.md) and [agent roles](agents/README.md).
+1. **See it working.** Your agent builds a local dashboard using a fictional day. Open a meeting to see what to prepare, or open a follow-up to see the message behind it.
+2. **Make it yours.** Tell the agent what you’re trying to move forward. Today keeps up to five priorities in view. You can start with one.
+3. **Connect a source when you’re ready.** Pick a mailbox or calendar. Your agent handles the integration and brings you in for account sign-in and permission. Chat and meeting notes are optional. You can also keep using sample data or enter items yourself.
 
-## Reuse
+Once it’s running, try asking **“What can I move forward before my next meeting?”** or **“Who am I waiting on?”** At the end of the week, ask **“Which of my priorities actually got time on my calendar?”**
 
-The code, agent definitions, documentation and fictional example are available under the [MIT License](LICENSE). Fork or download this kit to build your own Today. Keep personal inputs, connector credentials and live outputs in a private workspace.
+The public kit contains fictional data. Your agent builds your personal version in a separate local workspace. The [agent instructions](AGENTS.md), [tool access guide](TOOLS.md) and [five role definitions](agents/README.md) are here if you’re curious about the details.
+
+You’re welcome to use, adapt and share the kit under the [MIT License](LICENSE).
