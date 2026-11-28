@@ -20,6 +20,8 @@ Your agent handles the download, setup, coding and testing. You can start withou
 
 Once it’s running, try asking **“What can I move forward before my next meeting?”** or **“Who am I waiting on?”** At the end of the week, ask **“Which of my priorities actually got time on my calendar?”**
 
-The public kit contains fictional data. Your agent builds your personal version in a separate local workspace. The [agent instructions](AGENTS.md), [tool access guide](TOOLS.md) and [five role definitions](agents/README.md) are here if you’re curious about the details.
+Today also keeps day notes, prepares an editable weekly status, and shows what its background jobs actually checked. If a meeting recap mentions a promise without naming the owner, Today creates a follow-up to verify who owns it. You can ask for more detail right on that action.
+
+Your agent follows the [complete rebuild brief](REBUILD-BRIEF.md), based on the original system. It builds and tests the local application, then connects the sources you authorize. The public kit contains fictional data. Your agent builds your personal version in a separate local workspace. The [agent instructions](AGENTS.md), [tool access guide](TOOLS.md) and [eight background jobs](agents/README.md) are here if you’re curious about the details.
 
 You’re welcome to use, adapt and share the kit under the [MIT License](LICENSE).

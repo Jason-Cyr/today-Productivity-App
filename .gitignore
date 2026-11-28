@@ -4,3 +4,7 @@ private/
 __pycache__/
 .DS_Store
 *.sqlite*
+*.db
+*.db-wal
+*.db-shm
+backups/
