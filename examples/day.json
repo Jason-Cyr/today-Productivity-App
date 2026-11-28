@@ -1,0 +1,10 @@
+{
+  "date":"2026-05-05",
+  "priorities":["Open the community garden","Prepare the summer workshop"],
+  "tasks":[
+    {"action":"Send the garden layout to the volunteers","direction":"I owe","priority":"Open the community garden","due":"2026-05-05","source":"mail-1"},
+    {"action":"Confirm the workshop room","direction":"Waiting on Rowan","priority":"Prepare the summer workshop","due":null,"source":"mail-2"}
+  ],
+  "meetings":[{"time":"10:00","title":"Garden walkthrough","priority":"Open the community garden","prep":"Bring the latest layout and confirm where the raised beds will go.","source":"event-1"}],
+  "evidence":{"mail-1":"I’ll send the garden layout before Tuesday’s walkthrough.","mail-2":"Rowan: I’ll confirm the room once I hear back.","event-1":"Agenda: choose the raised-bed locations."}
+}
