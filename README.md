@@ -2,7 +2,9 @@
 
 I asked AI to help me keep up. It gave me a daily brief. Now I had one more thing to read.
 
-So I built Today. When I get half an hour between meetings, I can open it and see which priority needs attention, what I promised someone, and what can wait. This is the kit from my video *How a Busy Executive Uses Codex to Manage Their Work*. Give it to your coding agent to build a version around your day.
+So I built Today. When I get half an hour between meetings, I can open it and see which priority needs attention, what I promised someone, and what can wait. Give this kit to your coding agent to build a version around your day.
+
+**Watch on YouTube:** [How a Busy Executive Uses Codex to Manage Their Work](https://www.youtube.com/watch?v=Pjv3B4kGvjI)
 
 ## Start with one sentence
 
